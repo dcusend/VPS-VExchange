@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<con:interface xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:con="http://eviware.com/soapui/config" xsi:type="con:WsdlInterface" id="c31d4e8f-78ec-4698-8c31-b498e3ed7513" wsaVersion="NONE" name="VexchangeHttpBinding" type="wsdl" bindingName="{https://www.velocitypayment.com/vexchange-ns}VexchangeHttpBinding" soapVersion="1_1" anonymous="optional" definition="https://demo.velocitypayment.com/vexchange/services/Vexchange?WSDL">
+<con:interface xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:con="http://eviware.com/soapui/config" xsi:type="con:WsdlInterface" id="c31d4e8f-78ec-4698-8c31-b498e3ed7513" wsaVersion="NONE" name="VexchangeHttpBinding" type="wsdl" bindingName="{https://www.velocitypayment.com/vexchange-ns}VexchangeHttpBinding" soapVersion="1_1" anonymous="optional" definition="https://demo.velocitypayment.com/vexchange/services/Vexchange?WSDL" lastUpdated="2026-10-01T10:05:39.563-04:00">
   <con:settings id="427f22c5-d310-45ec-bacc-5eae703f334d">
     <con:setting id="c31d4e8f-78ec-4698-8c31-b498e3ed7513fileName">VexchangeHttpBinding</con:setting>
   </con:settings>
